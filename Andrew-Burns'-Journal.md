@@ -3,7 +3,7 @@ Skype group call to discuss Prospectus and project.
 
 Set up Google Doc for the Prospectus.
 
-## 9/1/201, Friday (.1 hour)
+## 9/1/2017, Friday (.1 hour)
 Set up journal.
 
 
