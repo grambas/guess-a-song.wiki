@@ -7,7 +7,7 @@ Skype group call to discuss the prospectus and the project. Installing ZenHub ex
 Creating the work journal, editing the prospectus.
 
 ### 09/05/2017 (3 hour):
-Doing the git-bootcamp. [Screenshots](https://www.dropbox.com/sh/kbnnfm0xgse5mst/AAD4t983Hh9aH2NZEVLDsWIAa?dl=0)
+Doing the git-bootcamp. [Screenshots](https://www.dropbox.com/sh/kbnnfm0xgse5mst/AAD4t983Hh9aH2NZEVLDsWIAa?dl=0).
 Editing the prospectus. Skype group call to discuss to further discuss the prospectus.
 
 
