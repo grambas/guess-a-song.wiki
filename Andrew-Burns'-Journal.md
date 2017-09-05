@@ -6,7 +6,7 @@ Set up Google Doc for the Prospectus.
 ## 9/1/2017, Friday (.1 hour)
 Set up journal.
 
-##9/5/2017, Monday (1.25 hour)
+## 9/5/2017, Monday (1.25 hour)
 Skype call to discuss project expectations and finishing up the Prospectus.
 
 
