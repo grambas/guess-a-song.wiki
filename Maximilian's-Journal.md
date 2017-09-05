@@ -6,4 +6,8 @@ Skype group call to discuss the prospectus and the project. Installing ZenHub ex
 ### 09/01/2017 (0.5 hour):
 Creating the work journal, editing the prospectus.
 
-### Total: 1 hours
+### 09/05/2017 (2 hour):
+Doing the git-bootcamp. [Screenshots](https://www.dropbox.com/sh/kbnnfm0xgse5mst/AAD4t983Hh9aH2NZEVLDsWIAa?dl=0)
+
+
+### Total: 3 hours
