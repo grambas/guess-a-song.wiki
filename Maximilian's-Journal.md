@@ -10,5 +10,8 @@ Creating the work journal, editing the prospectus.
 Doing the git-bootcamp. [Screenshots](https://www.dropbox.com/sh/kbnnfm0xgse5mst/AAD4t983Hh9aH2NZEVLDsWIAa?dl=0).
 Editing the prospectus. Skype group call to discuss to further discuss the prospectus.
 
+### 09/06/2017 (0.3 hour):
+Discussing the prospetus.
 
-### Total: 4 hours
+
+### Total: 4.3 hours
