@@ -3,5 +3,4 @@
 <p>1 hr - Reviewed Prospectus. Added initial 7 principles for ethical consideration.</p>
 
 <h3>9.8.2017</h3>
-<p>3 hr - Git Bootcamp</p>
-![](https://drive.google.com/a/mail.gvsu.edu/file/d/0B38ZaB8PpmY0WEFKdFhGUDFZTnc/view?usp=sharing)
+<p>3 hr - <a src="https://drive.google.com/a/mail.gvsu.edu/file/d/0B38ZaB8PpmY0WEFKdFhGUDFZTnc/view?usp=sharing">Git Bootcamp</a></p>
