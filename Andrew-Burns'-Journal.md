@@ -9,11 +9,12 @@ Set up journal.
 ## 9/5/2017, Tuesday (1.25 hour)
 Skype call to discuss project expectations and finishing up the Prospectus.
 
-##9/6/2017, Wednesday (0.5 hour)
+## 9/6/2017, Wednesday (0.5 hour)
 Skype call to present Prospectus.
 
 ## 9/8/2017, Friday (1 hour)
 Git Bootcamp [Screenshots](https://drive.google.com/open?id=0B2MCqKElOED6eEFSQV9oT0dueW8)
+
 Set up Android Studio on my machine.
 
   
