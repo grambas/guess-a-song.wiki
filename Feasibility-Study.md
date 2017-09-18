@@ -1,31 +1,24 @@
 # Feasibility Study
 
 ## Team Guess-a-Song
----
 **Andrew Burns, JT Kawaski, Mindaugas Milius, Maximilian Senge**
 
 ## Overview
----
 asdasdasdasdasd
 
 ## Languages
----
 This app will be written in Java and will be developed in the IDE Android Studio.
 
 ## Frameworks, Libraries, and APIs
----
 asdasdasdasd
 
 ## Code Repository Organization
----
 asdasdasdasd
 
 ## Development
----
 Features of the app will be developed locally on our own machines. These features will belong to a Git branch named after their author. As each feature or issue is completed, they will be pushed and merged with the Github repo.
 
 ## Non-Trivial Requirements
----
 ### Music Library
 asdasdasda
 
@@ -33,7 +26,7 @@ asdasdasda
 asdasdasdas
 
 ## Wireframes
----
+
 ### Music Library Screen
 asdasdasd
 
@@ -47,19 +40,15 @@ asdasdasd
 asdasdasd
 
 ## Division of Labor
----
 asdasdasdasd
 
 ## Work Policies
----
 asdasdasd
 
 ## Test Plan
----
 asdasdasd
 
 ## Deliverables and Milestones
----
 ### Sprint 1
 * Feature
 * Feature
