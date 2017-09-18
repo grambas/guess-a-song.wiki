@@ -13,5 +13,7 @@ Editing the prospectus. Skype group call to discuss to further discuss the prosp
 ### 09/06/2017 (0.3 hour):
 Discussing the prospetus.
 
+### 09/18/2017 (2 hour)
+Prototyping the UI. Testing out libraries.
 
-### Total: 4.3 hours
+### Total: 6.3 hours
