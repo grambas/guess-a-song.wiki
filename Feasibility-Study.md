@@ -1,6 +1,5 @@
-# Feasibility Study
 
-## Team Guess-a-Song
+# Team Guess-a-Song
 **Andrew Burns, JT Kawaski, Mindaugas Milius, Maximilian Senge**
 
 ## Overview
