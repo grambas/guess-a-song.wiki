@@ -4,71 +4,71 @@
 ---
 **Andrew Burns, JT Kawaski, Mindaugas Milius, Maximilian Senge**
 
-##Overview
+## Overview
 ---
 asdasdasdasdasd
 
-##Languages
+## Languages
 ---
 This app will be written in Java and will be developed in the IDE Android Studio.
 
-##Frameworks, Libraries, and APIs
+## Frameworks, Libraries, and APIs
 ---
 asdasdasdasd
 
-##Code Repository Organization
+## Code Repository Organization
 ---
 asdasdasdasd
 
-##Development
+## Development
 ---
 Features of the app will be developed locally on our own machines. These features will belong to a Git branch named after their author. As each feature or issue is completed, they will be pushed and merged with the Github repo.
 
-##Non-Trivial Requirements
+## Non-Trivial Requirements
 ---
-###Music Library
+### Music Library
 asdasdasda
 
-###Multiplayer
+### Multiplayer
 asdasdasdas
 
-##Wireframes
+## Wireframes
 ---
-###Music Library Screen
+### Music Library Screen
 asdasdasd
 
-###Host Screen
+### Host Screen
 asdasdasd
 
-###Player Screen
+### Player Screen
 asdasdasd
 
-###Score Screen
+### Score Screen
 asdasdasd
 
-##Division of Labor
+## Division of Labor
 ---
 asdasdasdasd
 
-##Work Policies
+## Work Policies
 ---
 asdasdasd
 
-##Test Plan
+## Test Plan
 ---
 asdasdasd
 
-##Deliverables and Milestones
+## Deliverables and Milestones
 ---
-###Sprint 1
+### Sprint 1
 * Feature
 * Feature
 
-###Sprint 2
+### Sprint 2
 * Feature
 * Feature
 
-###Sprint 3
+### Sprint 3
 **We expect a more accurate list of features for Sprint 3 as we work on Sprints 1 and 2.**
 * Feature
 * Feature
