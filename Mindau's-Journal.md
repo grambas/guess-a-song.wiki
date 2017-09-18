@@ -1,10 +1,12 @@
-# Total 6.4h
+# Total 6.9h
 
 ***
 
-## 18/09/2017 | 3h
+## 18/09/2017 | 3.5h
 * Researching new technologies
 * Game UI wire-frameing
+* Feasibility Study
+
 
 ## 06/09/2017 1.5h
 * Working on Prospectus 1h
