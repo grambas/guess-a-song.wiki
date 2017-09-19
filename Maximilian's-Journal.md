@@ -18,5 +18,6 @@ Prototyping the UI. Testing out libraries.
 
 ### 09/19/2017 (4 hour)
 Researching android development and creating an ui-prototype.
+Feasibility study.
 
 ### Total: 10.3 hours
