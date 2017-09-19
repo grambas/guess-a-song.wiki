@@ -17,11 +17,13 @@ Git Bootcamp [Screenshots](https://drive.google.com/open?id=0B2MCqKElOED6eEFSQV9
 
 Set up Android Studio on my machine.
 
-## 9/18/2017, Monday (1 hour)
+## 9/18/2017, Monday (3 hours)
 Set up Milestone, Epics, Issues, and Documentation for Feasibility Study.
+
+Got started on a prototype for acquiring song metadata.
 
   
   
 ***
 
-### Total: (4.85 hours)
+### Total: (6.85 hours)
