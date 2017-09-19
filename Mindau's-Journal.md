@@ -1,11 +1,16 @@
-# Total 6.9h
+# Total 10.9h
 
 ***
 
+## 19/09/2017 | 4h
+* Learning  to work with Android Studio & Android App development 
+* Analyzing PubNub Android SDK
+* Making multiplayer-prototype
+
 ## 18/09/2017 | 3.5h
-* Researching new technologies
-* Game UI wire-frameing
-* Feasibility Study
+* Researching new technologies (Sockets, network communication)
+* Game UI Mockup
+* Feasibility Study editing
 
 
 ## 06/09/2017 1.5h
