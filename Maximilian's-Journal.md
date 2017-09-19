@@ -16,4 +16,7 @@ Discussing the prospetus.
 ### 09/18/2017 (2 hour)
 Prototyping the UI. Testing out libraries.
 
-### Total: 6.3 hours
+### 09/19/2017 (3 hour)
+Researching android development and creating an ui-prototype.
+
+### Total: 9.3 hours
