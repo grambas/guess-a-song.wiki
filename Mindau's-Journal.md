@@ -1,6 +1,14 @@
-# Total 10.9h
+# Total 12.4h
 
 ***
+
+
+## 20/09/2017 | 1.5h
+* Data Storage consideration for project
+* Working on Feasibility Study document
+* Peer evaluation form
+* Sprints planning
+
 
 ## 19/09/2017 | 4h
 * Learning  to work with Android Studio & Android App development 
