@@ -39,7 +39,7 @@
 
 ## Wireframes (Views)
 
-Mockup - [https://marvelapp.com/project/2268766/](https://marvelapp.com/project/2268766/)
+Mockup - [https://marvelapp.com/36ab1j5)
 
 ### General
 * Main Menu
