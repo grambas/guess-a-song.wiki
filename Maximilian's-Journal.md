@@ -20,4 +20,7 @@ Prototyping the UI. Testing out libraries.
 Researching android development and creating an ui-prototype.
 Feasibility study.
 
+### 09/20/2017 (1 hour)
+Researching the Espresso ui testing framework. Working on the feasibility study.
+
 ### Total: 10.3 hours
