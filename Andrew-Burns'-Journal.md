@@ -22,8 +22,13 @@ Set up Milestone, Epics, Issues, and Documentation for Feasibility Study.
 
 Got started on a prototype for acquiring song metadata.
 
-  
+## 9/19/2017, Tuesday (2.5 hours)
+Worked on Github Organization.
+
+Worked on Feasibility Study documentation.
+
+Worked on songplayer prototype.  
   
 ***
 
-### Total: (6.85 hours)
+### Total: (9.35 hours)
