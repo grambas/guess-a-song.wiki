@@ -72,7 +72,7 @@ Mockup - [https://marvelapp.com/project/2268766/](https://marvelapp.com/project/
 ### Multiplayer
    Multiplayer prototype proofs that, device can connect to Pubnub. Can successfully subscribe to game room and also publish data to that channel in JSON format . Android Monitor log shows that published message was successfully delivered to all listeners.
 [Link](https://drive.google.com/open?id=0BzFkZhCf3S9FWmJmdUxrTVJmSWs) 
-![](https://imgur.com/n2fkoOX)
+![](https://i.imgur.com/n2fkoOX.png)
 
 ## Division of Labor
    While none of our team truly specializes in any one subject, some of us are more focused on the front end than the back end and visa-versa. We will all help out on the project as needed but Mindau and Andrew will focus on the back end while Max and JT focus on the front end. 
