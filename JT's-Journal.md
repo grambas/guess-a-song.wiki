@@ -20,4 +20,9 @@
 </p>
 <hr>
 
-<h2>Total Time: 6.0 hours</h2>
+<h2>9.18.2017 (4.0 hour)</h2>
+<p>Began and completed majority of Song Discovery prototype.
+</p>
+<hr>
+
+<h2>Total Time: 10.0 hours</h2>
