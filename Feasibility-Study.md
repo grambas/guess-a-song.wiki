@@ -25,7 +25,7 @@
 ## Data Storage
    Music Library will be stored in SQL Database. The artist and title will be extracted from the file’s metadata. The Host player can later easily edit if the file name is not correctly spelled or contents other inaccuracy.
 
-![](https://imgur.com/yGJ1Wqa)
+![](https://i.imgur.com/yGJ1Wqa.png)
 
 
 ## Non-Trivial Requirements
@@ -35,7 +35,7 @@
 ### Multiplayer
    To exchange data between players we will use globally distributed PubNub realtime data stream network (DSN). It uses Publisher/Listener message system which allows easy data exchange. Think of PubNub as a Content Delivery Network (CDN), but for the streaming web. While a CDN is designed to serve static content (i.e. ‘data at rest’), a Data Stream Network (DSN) is optimized for serving dynamic content (i.e. ‘data in motion’), in realtime.
 
-![](https://imgur.com/Pu5sGqA)
+![](https://i.imgur.com/Pu5sGqA.png)
 
 ## Wireframes (Views)
 
@@ -60,7 +60,7 @@ Mockup - [https://marvelapp.com/project/2268766/](https://marvelapp.com/project/
 ### Song Player
    A simple demonstration of the ability to play a song from a random start time. The user can stop the player or start the song at a random time.
 
-![](https://imgur.com/rYPWXed)
+![](https://i.imgur.com/rYPWXed.png)
 
 ### UI Prototype 
    Simple demonstration of how the ui, based on the wireframes, could look like. Most of the elements don’t do anything yet, except for the buttons which are used to switch to the next screen.
