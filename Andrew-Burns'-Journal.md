@@ -28,7 +28,12 @@ Worked on Github Organization.
 Worked on Feasibility Study documentation.
 
 Worked on songplayer prototype.  
-  
+
+## 9/20/2017, Wednesday (1.5 hours)
+Worked on Feasibility Study documentation.
+
+Filled out peer evaluation form.
+
 ***
 
-### Total: (9.35 hours)
+### Total: (10.85 hours)
