@@ -25,4 +25,21 @@
 </p>
 <hr>
 
-<h2>Total Time: 10.0 hours</h2>
+<h2>9.19.2017 (1.5 hour)</h2>
+<p>Completed Song Discovery prototype.<br>
+Closed Song Discovery and Song Recognition stories.
+</p>
+<hr>
+
+<h2>9.20.2017 (0.25 hour)</h2>
+<p>Wrote description for Song Disovery prototype for Feasibility document.<br>
+Proofread Feasibility document.
+</p>
+<hr>
+
+<h2>9.21.2017 (0.15 hour)</h2>
+<p>Completed Peer Evaluation.
+</p>
+<hr>
+
+<h2>Total Time: 11.90 hours</h2>
