@@ -23,4 +23,7 @@ Feasibility study.
 ### 09/20/2017 (1.5 hour)
 Researching the Espresso ui testing framework. Working on the feasibility study.
 
-### Total: 11.8 hours
+### 09/21/2017 (0.25 hour)
+Online meeting to discuss the feasibility study.
+
+### Total: 12.05 hours
