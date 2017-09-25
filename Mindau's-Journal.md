@@ -1,6 +1,13 @@
-# Total 12.4h
+# Total 15.4h
 
 ***
+## 25/09/2017 | 3h
+* Customized Wiki Sidebar
+* Created very simple Logo sample
+* Worked on Sprint 1 Report Document
+* Created Release for Feasibility Study
+* Created Issues and Epics for Sprint 1 at ZenHub
+
 
 
 ## 20/09/2017 | 1.5h
