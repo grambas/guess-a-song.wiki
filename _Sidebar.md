@@ -8,7 +8,7 @@ Journals
 - [[Maximilian's-Journal]]
 - [[Mindau's-Journal]]
 
-Deliveables
+Deliverables
 =====================
 
 - [[Prospectus]]
