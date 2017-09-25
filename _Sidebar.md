@@ -4,9 +4,10 @@
 Journals
 =====================
 
-- [[JT's-Journal]]
-- [[Maximilian's-Journal]]
-- [[Mindau's-Journal]]
+- [[JT's Journal]]
+- [[Maximilian's Journal]]
+- [[Mindau's Journal]]
+- [[Andrew-Burns' Journal]]
 
 Deliverables
 =====================
