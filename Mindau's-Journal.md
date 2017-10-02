@@ -1,6 +1,15 @@
-# Total 15.4h
+# Total 19.7h
 
 ***
+## 02/10/2017 | 3h
+* DatabaseHanlder with CRUD Methods and tested demo application
+* UML Diagram
+
+
+## 27/09/2017 | 1.3h
+* Initialize main application project in master branch
+
+
 ## 25/09/2017 | 3h
 * Customized Wiki Sidebar
 * Created very simple Logo sample
