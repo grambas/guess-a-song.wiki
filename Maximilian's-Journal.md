@@ -29,4 +29,7 @@ Online meeting to discuss the feasibility study.
 ### 10/02/2017 (2.5 hour)
 Adding issue's, testing, doing research, working on the ui.
 
-### Total: 14.55 hours
+### 10/03/2017 (2.5 hour)
+Adding song selector screen.
+
+### Total: 17.05 hours
