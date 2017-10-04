@@ -32,4 +32,7 @@ Adding issue's, testing, doing research, working on the ui.
 ### 10/03/2017 (2.5 hour)
 Adding song selector screen.
 
-### Total: 17.05 hours
+### 10/04/2017 (1 hour)
+Adding multiple screens.
+
+### Total: 18.05 hours
