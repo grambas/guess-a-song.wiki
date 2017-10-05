@@ -1,6 +1,18 @@
-# Total 19.7h
+# Total 23.7h
 
 ***
+
+## 06/10/2017 | 3h
+* Learning android game structures 
+* Settings input validation, _Settings_ class
+* Implementing Model objects as _Parcelable_ for easy and efficient data exchange within activities
+* Binding GUI elements (_HostGame_,_SelectSongs_) with Models (_Settigns_, _Song_)
+
+## 03/10/2017 | 1h
+* Fake Songs import function to database
+
+
+
 ## 02/10/2017 | 3h
 * DatabaseHanlder with CRUD Methods and tested demo application
 * UML Diagram
