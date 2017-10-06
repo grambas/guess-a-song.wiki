@@ -35,4 +35,7 @@ Adding song selector screen.
 ### 10/04/2017 (1 hour)
 Adding multiple screens.
 
+### 10/06/2017 (1.5 hour)
+Adding more screens. 
+
 ### Total: 18.05 hours
