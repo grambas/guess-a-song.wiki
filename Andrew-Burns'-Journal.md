@@ -47,6 +47,11 @@ After tests, singleplayer gamemode needs a fair bit of fixing. I did not realize
 
 Merged and pushed my singleplayer mode to the master branch.
 
+## 10/9/2017, Monday (2 hours)
+Worked on Sprint 1 document.
+
+Did peer evals and app testing.
+
 ***
 
-### Total: (16.35 hours)
+### Total: (18.35 hours)
