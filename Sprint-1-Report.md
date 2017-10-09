@@ -59,4 +59,4 @@ Below is the documentation for the changes made to the burndown chart for Sprint
 * Timer
 
 ## Conclusion
-	Overall, we are on track. Despite some setbacks, some hard work got us where we needed to be. Sprint #2 will likely be the most challenging phase of our project since it will require a lot of testing to ensure smooth and reliable multiplayer gameplay. We are all looking forward to the challenge. 
+   Overall, we are on track. Despite some setbacks, some hard work got us where we needed to be. Sprint #2 will likely be the most challenging phase of our project since it will require a lot of testing to ensure smooth and reliable multiplayer gameplay. We are all looking forward to the challenge. 
