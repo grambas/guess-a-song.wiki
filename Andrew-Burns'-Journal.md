@@ -34,6 +34,19 @@ Worked on Feasibility Study documentation.
 
 Filled out peer evaluation form.
 
+## 10/3/2017, Tuesday (1.5 hours)
+Set up skeleton for the singleplayer gamemode. Started fleshing out some of the functions.
+
+## 10/5/2017, Thursday (1 hour)
+Built the Question model class. Worked on the different constructors to generate questions.
+
+## 10/8/2017, Sunday (3 hours)
+Working on finishing up initial build of the singleplayer gamemode. I have yet to test.
+
+After tests, singleplayer gamemode needs a fair bit of fixing. I did not realize the test database was just entries with no actual song files associated with them. Or rather, there might be actual songs associated with them, but they are located on someone else's phone and not actually built into the test environment. It should work fine once some actual files are in there.
+
+Merged and pushed my singleplayer mode to the master branch.
+
 ***
 
-### Total: (10.85 hours)
+### Total: (16.35 hours)
