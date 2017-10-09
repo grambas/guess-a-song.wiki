@@ -1,6 +1,14 @@
-# Total 23.7h
+# Total 31.4h
 
 ***
+
+## 09/10/2017 | 7.7h
+* Question generation
+* Objects migrating within Game creation activities (steps)
+* Finalized sprint1 release
+* Worked on Sprint 1 Report Document
+* Created Sprint 2 new issues
+
 
 ## 06/10/2017 | 3h
 * Learning android game structures 
