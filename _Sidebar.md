@@ -16,6 +16,10 @@ Deliverables
 - [[Feasibility Study]]
 - [[Sprint 1 Report]]
 - [[Sprint 1 Presentation]]
+- [[Sprint 2 Report]]
+- [[Sprint 2 Presentation]]
+- [[Sprint 3 Report]]
+- [[Sprint 3 Presentation]]
 
 Miscellaneous
 =====================
