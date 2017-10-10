@@ -38,4 +38,7 @@ Adding multiple screens.
 ### 10/06/2017 (1.5 hour)
 Adding more screens. 
 
-### Total: 19.55 hours
+### 10/09/2017 (0.5 hour)
+Testing. Working on the sprint report.
+
+### Total: 20.05 hours
