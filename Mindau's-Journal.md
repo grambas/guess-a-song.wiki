@@ -1,6 +1,11 @@
-# Total 32.4h
+# Total 38.4h
 
-***
+*** 6h
+* Database and Storage music files synchronization
+* Sprint 1 Presentation
+
+## 12/10/2017 | 1h
+* Worked on Sprint 1 Presentation slides
 
 ## 09/10/2017 | 1h
 * Worked on Sprint 1 Presentation slides
