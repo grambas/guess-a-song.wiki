@@ -41,4 +41,7 @@ Adding more screens.
 ### 10/09/2017 (0.5 hour)
 Testing. Working on the sprint report.
 
-### Total: 20.05 hours
+### 10/10/2017 (0.3 hour)
+Working on the presentation.
+
+### Total: 20.35 hours
