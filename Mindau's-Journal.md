@@ -3,7 +3,7 @@
 ***
 
 ## 09/10/2017 | 1h
-* Worked at Sprint 1 Presentation slides
+* Worked on Sprint 1 Presentation slides
 
 ## 09/10/2017 | 7.7h
 * Question generation
