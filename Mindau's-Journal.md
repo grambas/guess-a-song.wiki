@@ -1,6 +1,14 @@
-# Total 38.4h
+# Total 48.4h
 
 ***
+## 17/10/2017 | 10h
+* Multiplayer functionality
+  *  Model classes
+  *  Custom Adapter
+  *  Callback listener
+  *  PubNub Client Wrapper
+  *  Host waiting room view
+
 
 ## 12/10/2017 | 6h
 * Database and Storage music files synchronization
