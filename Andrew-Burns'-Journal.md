@@ -52,6 +52,9 @@ Worked on Sprint 1 document.
 
 Did peer evals and app testing.
 
+## 10/12/2017, Thursday (0.5 hours)
+Sprint 1 Presentation.
+
 ***
 
-### Total: (18.35 hours)
+### Total: (18.85 hours)
