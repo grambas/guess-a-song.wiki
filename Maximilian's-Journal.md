@@ -44,10 +44,13 @@ Testing. Working on the sprint report. Did peer eval.
 ### 10/10/2017 (0.3 hour)
 Working on the presentation.
 
-### 10/12/2017 (0.5)
+### 10/12/2017 (0.5 hour)
 Sprint 1 presentation.
 
-### 10/20/2017 (2.5)
+### 10/20/2017 (2.5 hour)
 Implementing playing/pausing songs and having a timer.
 
-### Total: 23.45 hours
+### 10/22/2017 (1 hour)
+Fixing timer.
+
+### Total: 24.45 hours
