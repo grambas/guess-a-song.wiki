@@ -53,4 +53,7 @@ Implementing playing/pausing songs and having a timer.
 ### 10/22/2017 (1 hour)
 Fixing timer.
 
-### Total: 24.45 hours
+### 10/24/2017 (0.50 hour)
+Doing research.
+
+### Total: 24.95 hours
