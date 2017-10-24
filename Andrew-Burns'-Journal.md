@@ -55,6 +55,9 @@ Did peer evals and app testing.
 ## 10/12/2017, Thursday (0.5 hours)
 Sprint 1 Presentation.
 
+## 10/24/2017, Tuesday (2 hours)
+Attempting to familiarize my self with PubNub.
+
 ***
 
-### Total: (18.85 hours)
+### Total: (20.85 hours)
