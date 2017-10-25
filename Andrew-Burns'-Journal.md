@@ -60,6 +60,7 @@ Attempting to familiarize my self with PubNub.
 
 ## 10/25/2017, Wednesday (1.5 hours)
 Trying to get the Issues Board more organized and accurate.
+
 Discovered Slack has not been sending me notifications. I missed a few communications from my group. I thought they were just being quiet. I can't fix the past, but I've made a mental note to check Slack daily from now on.
 
 ***
