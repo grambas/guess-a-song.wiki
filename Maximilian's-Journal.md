@@ -56,4 +56,7 @@ Fixing timer.
 ### 10/24/2017 (0.50 hour)
 Doing research.
 
-### Total: 24.95 hours
+### 10/25/2017 (3 hour)
+Finishing timer/playing/pause functionality. Adding back-button implementation. Started "next"-button implementation.
+
+### Total: 27.95 hours
