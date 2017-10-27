@@ -59,4 +59,7 @@ Doing research.
 ### 10/25/2017 (3 hour)
 Finishing timer/playing/pause functionality. Adding back-button implementation. Started "next"-button implementation.
 
-### Total: 27.95 hours
+### 10/27/2017 (0.25 hour)
+Adding issue. Looking into code.
+
+### Total: 28.2 hours
