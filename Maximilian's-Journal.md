@@ -62,4 +62,7 @@ Finishing timer/playing/pause functionality. Adding back-button implementation. 
 ### 10/27/2017 (0.25 hour)
 Adding issue. Looking into code.
 
-### Total: 28.2 hours
+### 10/29/2017 (1 hour)
+Trying to understand the code and PubNub.
+
+### Total: 29.2 hours
