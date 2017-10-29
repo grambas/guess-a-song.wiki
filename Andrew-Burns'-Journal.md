@@ -63,6 +63,15 @@ Trying to get the Issues Board more organized and accurate.
 
 Discovered Slack has not been sending me notifications. I missed a few communications from my group. I thought they were just being quiet. I can't fix the past, but I've made a mental note to check Slack daily from now on.
 
+## 10/26/2017, Thursday (1 hour)
+More attempting to understand PubNub.
+
+## 10/27/2017, Friday (2 hours)
+Met with JT to try and help him get up to speed on the project.
+
+## 10/28/2017, Saturday (3 hours)
+Worked on issues #48 and #49.
+
 ***
 
-### Total: (22.35 hours)
+### Total: (28.35 hours)
