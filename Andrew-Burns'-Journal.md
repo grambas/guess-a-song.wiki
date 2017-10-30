@@ -79,6 +79,9 @@ Finished and closed Worked issues #48, #49, #50, and #52.
 
 Updated journal.
 
+## 10/30/2017, Monday (1 hour)
+Did group evals.
+
 ***
 
-### Total: (32.35 hours)
+### Total: (33.35 hours)
