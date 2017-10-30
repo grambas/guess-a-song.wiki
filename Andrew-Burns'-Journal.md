@@ -72,6 +72,13 @@ Met with JT to try and help him get up to speed on the project.
 ## 10/28/2017, Saturday (3 hours)
 Worked on issues #48 and #49.
 
+## 10/29/2017, Sunday (4 hours)
+Worked on issues #48, #49, #50, and #52.
+
+Finished and closed Worked issues #48, #49, #50, and #52.
+
+Updated journal.
+
 ***
 
-### Total: (28.35 hours)
+### Total: (32.35 hours)
