@@ -65,4 +65,7 @@ Adding issue. Looking into code.
 ### 10/29/2017 (1 hour)
 Trying to understand code from other commits and PubNub.
 
-### Total: 29.2 hours
+### 10/30/2017 (3 hour)
+Fixing some problem's with android studio on my end. Revisiting and testing code. Create Sprint 2 Report document. Adding issue.
+
+### Total: 32.2 hours
