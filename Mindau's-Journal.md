@@ -1,6 +1,15 @@
-# Total 48.4h
+# Total 62.4h
 
 ***
+
+## 17/10/2017 | 5h
+* Working on issue #43
+
+## 17/10/2017 | 9h
+* Working on issue #43
+* Merging separate team work to master branch
+
+
 ## 17/10/2017 | 10h
 * Multiplayer functionality
   *  Model classes
