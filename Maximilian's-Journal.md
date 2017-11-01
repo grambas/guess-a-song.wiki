@@ -68,4 +68,7 @@ Trying to understand code from other commits and PubNub.
 ### 10/30/2017 (4 hour)
 Fixing some problem's with android studio on my end. Revisiting and testing code. Create Sprint 2 Report document. Adding issue. Working on the Sprint 2 Report. Group evaluations.
 
-### Total: 33.2 hours
+### 11/1/2017 (1 hour)
+Working on the Sprint 2 presentation/report.
+
+### Total: 34.2 hours
