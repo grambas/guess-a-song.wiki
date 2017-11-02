@@ -1,6 +1,8 @@
-# Total 62.4h
+# Total 64.0h
 
 ***
+## 02/11/2017 | 1.6h
+* Working on Sprint 2 Report and preparing working application demonstration on laptop
 
 ## 17/10/2017 | 5h
 * Working on issue #43
