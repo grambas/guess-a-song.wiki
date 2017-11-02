@@ -79,9 +79,14 @@ Finished and closed Worked issues #48, #49, #50, and #52.
 
 Updated journal.
 
-## 10/30/2017, Monday (1 hour)
+## 10/30/2017, Monday (2 hours)
 Did group evals.
+
+Worked on Sprint #2 Report.
+
+## 11/1/2017, Wednesday (1 hour)
+Prepared for Sprint #2 Presentation.
 
 ***
 
-### Total: (33.35 hours)
+### Total: (35.35 hours)
