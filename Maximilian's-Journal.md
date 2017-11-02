@@ -71,4 +71,7 @@ Fixing some problem's with android studio on my end. Revisiting and testing code
 ### 11/1/2017 (1 hour)
 Working on the Sprint 2 presentation/report.
 
-### Total: 34.2 hours
+### 11/2/2017 (0.5 hour)
+Sprint 2 presentation.
+
+### Total: 34.7 hours
