@@ -1,6 +1,14 @@
-# Total 64.5h
+# Total 70.5h
 
 ***
+## 07/11/2017 | 6h
+* #53, #39 issues. 
+  *  Host player can send data with questions to players
+  *  Host player can reward for good / bad question
+  *  Host player can see players state in real-time
+  *  Host player can output Score list
+  *  Host player can check duplicate/multiple answers for one question
+
 
 ## 02/11/2017 | 2.1h
 * Working on Sprint 2 Report and preparing working application demonstration on laptop
