@@ -87,6 +87,11 @@ Worked on Sprint #2 Report.
 ## 11/1/2017, Wednesday (1 hour)
 Prepared for Sprint #2 Presentation.
 
+## 11/9/2017, Thursday (4 hours)
+Worked on issues 60 and 61.
+
+Did some research on how to handle UUIDs in Android.
+
 ***
 
-### Total: (35.35 hours)
+### Total: (39.35 hours)
