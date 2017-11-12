@@ -1,6 +1,12 @@
-# Total 70.5h
+# Total 76.5h
 
 ***
+
+## 12/11/2017 | 6h
+*  #42, #44,#54 issues and some code improvements
+
+
+
 ## 07/11/2017 | 6h
 * #53, #39 issues. 
   *  Host player can send data with questions to players
