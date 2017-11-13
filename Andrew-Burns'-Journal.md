@@ -95,11 +95,13 @@ Did some research on how to handle UUIDs in Android.
 ## 11/11/2017, Saturday (2 hours)
 Continued work on issues 60 and 61.
 
-## 11/12/2017, Sunday (6 hours)
+## 11/12/2017, Sunday (7 hours)
 Finished up and tested issues 60 and 61.
 
 Merged branch burnsan with master.
 
+Did group evals.
+
 ***
 
-### Total: (47.35 hours)
+### Total: (48.35 hours)
