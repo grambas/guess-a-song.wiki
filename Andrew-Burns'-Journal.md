@@ -100,7 +100,7 @@ Finished up and tested issues 60 and 61.
 
 Merged branch burnsan with master.
 
-Did group evals.
+Did peer evals.
 
 ***
 
