@@ -74,10 +74,10 @@ Working on the Sprint 2 presentation/report.
 ### 11/2/2017 (0.5 hour)
 Sprint 2 presentation.
 
-### 11/8/2017 (3 hour)
+### 11/8/2017 (2 hour)
 Setting up android studio on my laptop and researching navigation drawer.
 
 ### 11/9/2017 (3 hour)
 Researching tabs.
 
-### Total: 40.7 hours
+### Total: 39.7 hours
