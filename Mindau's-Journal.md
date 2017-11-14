@@ -1,6 +1,12 @@
-# Total 76.5h
+# Total 80.5h
 
 ***
+## 12/11/2017 | 4h
+* Code refactoring
+* bugs hunting
+* #65, #66, #67 issues
+
+
 
 ## 12/11/2017 | 6h
 *  #42, #44,#54 issues and some code improvements
