@@ -3,13 +3,13 @@
 ***
 
 ## 12/11/2017 | 4.5h
-* #69
+* [#69](https://github.com/grambas/guess-a-song/issues/69)
 
 ***
 ## 12/11/2017 | 4h
 * Code refactoring
 * bugs hunting
-* #65, #66, #67 issues
+* [#65](https://github.com/grambas/guess-a-song/issues/65), [#66](https://github.com/grambas/guess-a-song/issues/66), [#67](https://github.com/grambas/guess-a-song/issues/67) issues
 
 
 
@@ -19,7 +19,7 @@
 
 
 ## 07/11/2017 | 6h
-* #53, #39 issues. 
+* [#53](hhttps://github.com/grambas/guess-a-song/issues/53), [#38(hhttps://github.com/grambas/guess-a-song/issues/38) issues. 
   *  Host player can send data with questions to players
   *  Host player can reward for good / bad question
   *  Host player can see players state in real-time
@@ -32,10 +32,10 @@
 * Sprint 2 presentation
 
 ## 17/10/2017 | 5h
-* Working on issue #43
+* Working on issue [#43](hhttps://github.com/grambas/guess-a-song/issues/43)
 
 ## 17/10/2017 | 9h
-* Working on issue #43
+* Working on issue [#43](hhttps://github.com/grambas/guess-a-song/issues/43)
 * Merging separate team work to master branch
 
 
