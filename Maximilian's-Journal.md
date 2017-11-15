@@ -80,4 +80,7 @@ Setting up android studio on my laptop and researching navigation drawer.
 ### 11/9/2017 (3 hour)
 Researching tabs.
 
-### Total: 39.7 hours
+### 11/15/2017 (7.5 hour)
+Working on the sprint report, doing research and implement issue #59.
+
+### Total: 47.2 hours
