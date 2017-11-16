@@ -102,6 +102,9 @@ Merged branch burnsan with master.
 
 Did peer evals.
 
+## 11/15/2017, Wednesday (1 hour)
+Worked on Sprint 3 report.
+
 ***
 
-### Total: (48.35 hours)
+### Total: (49.35 hours)
