@@ -83,4 +83,7 @@ Researching tabs.
 ### 11/15/2017 (7.5 hour)
 Working on the sprint report, doing research and implement issue #59.
 
-### Total: 47.2 hours
+### 11/16/2017 (1 hour)
+Sprint 3 presentation. Working on the sprint report.
+
+### Total: 48.2 hours
