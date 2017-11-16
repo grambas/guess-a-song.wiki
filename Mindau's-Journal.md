@@ -1,6 +1,10 @@
-# Total 85.0h
+# Total 88.0h
 
 ***
+
+## 15/11/2017 | 3h
+* Fixed merge issues with [#59](https://github.com/grambas/guess-a-song/issues/59) for sprint3 release [9acc637](https://github.com/grambas/guess-a-song/commit/8504902466d83a07e3a031342bd0dce5af51b206)
+* Sprint report
 
 ## 12/11/2017 | 4.5h
 * [#69](https://github.com/grambas/guess-a-song/issues/69)
