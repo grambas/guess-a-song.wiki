@@ -105,6 +105,9 @@ Did peer evals.
 ## 11/15/2017, Wednesday (1 hour)
 Worked on Sprint 3 report.
 
+## 11/16/2017, Thursday (0.5 hours)
+Sprint 3 Presentation.
+
 ***
 
-### Total: (49.35 hours)
+### Total: (49.85 hours)
