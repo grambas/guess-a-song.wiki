@@ -86,4 +86,7 @@ Working on the sprint report, doing research and implement issue #59.
 ### 11/16/2017 (1 hour)
 Sprint 3 presentation. Working on the sprint report.
 
-### Total: 48.2 hours
+### 12/05/2017 (1.5 hour)
+Testing, minor changes to the player-screen
+
+### Total: 49.7 hours
