@@ -89,4 +89,7 @@ Sprint 3 presentation. Working on the sprint report.
 ### 12/05/2017 (1.5 hour)
 Testing, minor changes to the player-screen
 
-### Total: 49.7 hours
+### 12/07/2017 (1.5 hour)
+Adding game over screen, researching how to display scores in the player screen.
+
+### Total: 52.2 hours
