@@ -92,4 +92,7 @@ Testing, minor changes to the player-screen
 ### 12/07/2017 (1.5 hour)
 Adding game over screen, researching how to display scores in the player screen.
 
-### Total: 52.2 hours
+### 12/08/2017 (2.5 hour)
+Solving issue #72 and #78.
+
+### Total: 54.7 hours
