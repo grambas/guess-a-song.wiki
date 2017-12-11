@@ -1,6 +1,21 @@
-# Total 88.0h
+# Total 99.0h
 
 ***
+## 08/12/2017 | 10h
+* [#74](https://github.com/grambas/guess-a-song/issues/74)
+* [#75](https://github.com/grambas/guess-a-song/issues/75)
+* [#77](https://github.com/grambas/guess-a-song/issues/77)
+* [#80](https://github.com/grambas/guess-a-song/issues/80)
+* Final Report preparation
+* Final Presentation Slides preparation
+* Speech for presentation preparation
+* Final build realese (Sprint 4)
+
+***
+## 08/12/2017 | 1.0h
+* [#70](https://github.com/grambas/guess-a-song/issues/70)
+* [#71](https://github.com/grambas/guess-a-song/issues/71)
+
 
 ## 15/11/2017 | 3h
 * Fixed merge issues with [#59](https://github.com/grambas/guess-a-song/issues/59) for sprint3 release [9acc637](https://github.com/grambas/guess-a-song/commit/8504902466d83a07e3a031342bd0dce5af51b206)
