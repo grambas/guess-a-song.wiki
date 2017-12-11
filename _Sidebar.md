@@ -1,5 +1,10 @@
 [[[https://mindau.de/misc/logo210x210.jpg|alt="Logo"|height=210px|width=210px]]](https://github.com/grambas/guess-a-song)
 
+Final Deliverables
+=====================
+- [Final Report](https://docs.google.com/document/d/1eMX_jFCuyjpRCtpzKEmFw-3GbDh75-oOHnqXwLSapNc/edit?usp=sharing)
+- [Final Presentation](https://docs.google.com/)
+- [Project Video](https://youtube.com)
 
 Journals
 =====================
@@ -17,10 +22,4 @@ Deliverables
 - [[Sprint 1 Report]]
 - [[Sprint 1 Presentation]]
 - [[Sprint 2 Report]]
-- [[Sprint 2 Presentation]]
 - [[Sprint 3 Report]]
-- [[Sprint 3 Presentation]]
-
-Miscellaneous
-=====================
-- [[References & Resources]]
