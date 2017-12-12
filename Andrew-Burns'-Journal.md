@@ -108,6 +108,14 @@ Worked on Sprint 3 report.
 ## 11/16/2017, Thursday (0.5 hours)
 Sprint 3 Presentation.
 
+## 12/11/2017, Monday (4.5 hours)
+Preparing for final presentations. 
+
+## 12/12/2017, Tuesday (3 hours)
+Final presentations.
+
+Finishing up report. 
+
 ***
 
-### Total: (49.85 hours)
+### Total: (57.35 hours)
