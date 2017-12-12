@@ -4,7 +4,9 @@ Final Deliverables
 =====================
 - [Final Report](https://docs.google.com/document/d/1eMX_jFCuyjpRCtpzKEmFw-3GbDh75-oOHnqXwLSapNc/edit?usp=sharing)
 - [Final Presentation](https://docs.google.com/presentation/d/1z5Ij03GMaugtVkJ60QqDYIUTyTR0E2D5pTujLbsJBwc/edit?usp=sharing)
-- [Project Video](https://www.youtube.com/watch?v=hTtOU3Agabg&feature=youtu.be)
+- [Project Video (youtube)](https://www.youtube.com/watch?v=hTtOU3Agabg&feature=youtu.be)
+- [Project Video (download)](https://drive.google.com/file/d/1SMgkEpX-JQu5ESyv-Kmj1PVGyu4fsuNL/view?usp=sharing)
+
 
 Journals
 =====================
