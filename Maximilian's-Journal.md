@@ -101,4 +101,7 @@ Solving issue #79.
 ### 12/12/2017 (4.5 hour)
 Working on the sprint report/sprint presentation.
 
-### Total: 61.2 hours
+### 12/14/2017 (2.5 hour)
+Final presentation.
+
+### Total: 63.7 hours
