@@ -116,6 +116,10 @@ Final presentations.
 
 Finishing up report. 
 
+## 12/13/2017, Wednesday (1 hour)
+
+Proofreading report.
+
 ***
 
-### Total: (57.35 hours)
+### Total: (58.35 hours)
